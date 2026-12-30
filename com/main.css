@@ -432,3 +432,6 @@ button[aria-controls="episodes"]:hover { border-color: var(--gold); color: var(-
   .primary-nav { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: .2rem; }
   .primary-nav a { flex: none; }
 }
+
+.rank-tabs a.rank-tab{display:inline-flex;align-items:center;padding:.42rem .95rem;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text-2);font-size:.9rem;font-weight:600;text-decoration:none}
+.rank-tabs a.rank-tab[aria-pressed="true"]{background:var(--gold);color:#0f1115;border-color:var(--gold)}
