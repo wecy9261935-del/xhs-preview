@@ -1290,3 +1290,8 @@ body{margin:0;background:#0f1115}
 .rank-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
 .rank-tabs a.rank-tab{display:inline-flex;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600}
 .rank-tabs a.rank-tab[aria-pressed="true"]{background:var(--gold);color:#0f1115;border-color:var(--gold)}
+
+.drama-download{margin:18px 0 0}
+.main-nav a[data-nav="download"]{color:var(--gold);font-weight:700}
+.download-guide{margin-top:22px;color:var(--muted);line-height:1.8}
+.main-nav a[data-nav="download"]{display:inline-flex;align-items:center;padding:.28rem .75rem;border-radius:999px;border:1px solid rgba(245,183,49,.55);background:rgba(245,183,49,.12)}
