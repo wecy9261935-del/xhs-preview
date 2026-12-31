@@ -1848,3 +1848,19 @@ svg.brand-logo,
 @media(max-width:980px){
  .site.theme-editorial.theme-editorial .mag-copy {padding:22px 18px;}
 }
+
+/* 5-card topic rows in a single 5-column row on desktop */
+.site.theme-editorial .topic-block .work-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px 18px;
+}
+@media (max-width: 1024px) {
+  .site.theme-editorial .topic-block .work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .site.theme-editorial .topic-block .work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1765,3 +1765,19 @@ svg.brand-logo,
   .site.theme-clean .pill-filter-bar { border-radius: 18px; justify-content: flex-start; }
   .site.theme-clean .compact-grid, .site.theme-clean .compact-grid-4, .site.theme-clean .library-shell .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* 5-card topic rows in a single 5-column row on desktop */
+.site.theme-channel .topic-block .work-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+@media (max-width: 1024px) {
+  .site.theme-channel .topic-block .work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .site.theme-channel .topic-block .work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
