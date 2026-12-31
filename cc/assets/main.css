@@ -1849,18 +1849,24 @@ svg.brand-logo,
  .site.theme-editorial.theme-editorial .mag-copy {padding:22px 18px;}
 }
 
-/* 5-card topic rows in a single 5-column row on desktop */
-.site.theme-editorial .topic-block .work-grid {
+/* 5-column desktop grids for topics, topic detail, library & originals (keep 8-card mag-grid-section at 4 cols) */
+.site.theme-editorial .work-grid {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 24px 18px;
 }
+.site.theme-editorial .mag-grid-section .work-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 22px;
+}
 @media (max-width: 1024px) {
-  .site.theme-editorial .topic-block .work-grid {
+  .site.theme-editorial .work-grid,
+  .site.theme-editorial .mag-grid-section .work-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 @media (max-width: 760px) {
-  .site.theme-editorial .topic-block .work-grid {
+  .site.theme-editorial .work-grid,
+  .site.theme-editorial .mag-grid-section .work-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
