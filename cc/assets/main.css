@@ -1850,23 +1850,23 @@ svg.brand-logo,
 }
 
 /* 5-column desktop grids for topics, topic detail, library & originals (keep 8-card mag-grid-section at 4 cols) */
-.site.theme-editorial .work-grid {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 24px 18px;
+.site.theme-editorial.theme-editorial .work-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 24px 18px !important;
 }
-.site.theme-editorial .mag-grid-section .work-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 28px 22px;
+.site.theme-editorial.theme-editorial .mag-grid-section .work-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 28px 22px !important;
 }
 @media (max-width: 1024px) {
-  .site.theme-editorial .work-grid,
-  .site.theme-editorial .mag-grid-section .work-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .site.theme-editorial.theme-editorial .work-grid,
+  .site.theme-editorial.theme-editorial .mag-grid-section .work-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
 }
 @media (max-width: 760px) {
-  .site.theme-editorial .work-grid,
-  .site.theme-editorial .mag-grid-section .work-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .site.theme-editorial.theme-editorial .work-grid,
+  .site.theme-editorial.theme-editorial .mag-grid-section .work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 }
