@@ -1781,3 +1781,85 @@ svg.brand-logo,
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 }
+
+
+/* Fix tv-screen hero to show full 3:4 portrait posters without cropping */
+.site.theme-channel.theme-channel .tv-showcase-grid {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr) !important;
+  align-items: center !important;
+  gap: 28px !important;
+}
+.site.theme-channel.theme-channel .tv-screen {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) !important;
+  gap: 14px !important;
+  align-items: start !important;
+  padding: 16px !important;
+}
+.site.theme-channel.theme-channel .tv-screen-main {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+.site.theme-channel.theme-channel .tv-screen-side {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  align-items: start !important;
+}
+.site.theme-channel.theme-channel .tv-screen-mini {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+.site.theme-channel.theme-channel .tv-screen-main .cover-frame,
+.site.theme-channel.theme-channel .tv-screen-mini .cover-frame {
+  aspect-ratio: 3 / 4 !important;
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+}
+.site.theme-channel.theme-channel .tv-screen-main .cover-frame img,
+.site.theme-channel.theme-channel .tv-screen-mini .cover-frame img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+}
+.site.theme-channel.theme-channel .tv-screen-caption {
+  position: static !important;
+  padding: 2px 2px 0 !important;
+  background: none !important;
+  border-radius: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+}
+.site.theme-channel.theme-channel .tv-screen-caption span {
+  font-size: 11px !important;
+  color: #10b981 !important;
+}
+.site.theme-channel.theme-channel .tv-screen-caption strong,
+.site.theme-channel.theme-channel .tv-screen-mini strong {
+  font-size: 14px !important;
+  line-height: 1.35 !important;
+  color: #f4f7f6 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+@media (max-width: 1024px) {
+  .site.theme-channel.theme-channel .tv-showcase-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+@media (max-width: 640px) {
+  .site.theme-channel.theme-channel .tv-screen {
+    grid-template-columns: 1fr !important;
+  }
+  .site.theme-channel.theme-channel .tv-screen-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
